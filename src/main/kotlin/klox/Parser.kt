@@ -326,6 +326,9 @@ class Parser(private val tokens: List<Token>) {
                 TokenType.PRINT,
                 TokenType.RETURN ->
                     return
+                else -> {
+                    // nop
+                }
             }
             advance()
         }
